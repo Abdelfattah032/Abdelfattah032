@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Abdelfattah 👋
 
-<!--
-**Abdelfattah032/Abdelfattah032** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Software Quality Assurance | Computer Science & Information Systems
+I am a detail-oriented professional with a background in **Computer Science** and **Information Systems**, specializing in **Software Testing** and **Data Annotation**.
 
-Here are some ideas to get you started:
+- 🔭 **Current Focus:** AI Red Teaming, LLM Evaluation, and Geospatial Analysis.
+- 🛠️ **Technical Stack:** Python, QGIS, Data Labeling, and Manual/Automated Testing.
+- 🎓 **Education:** PhD Holder (STEM) with a strong foundation in Technical Verification.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Stack & Tools
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+---
+
+### 📈 GitHub Statistics
+<p align="left">
+<img src="https://github-readme-stats.vercel.app/api?username=Abdelfattah032&show_icons=true&theme=radical" alt="Abdelfattah's Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelfattah032&layout=compact&theme=radical" alt="Top Languages" />
+</p>
